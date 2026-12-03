@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pestañas y carrusel de imágenes</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Pestañas y carrusel de imágenes</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Pollo KFC</h2>
+      <div class="tabs">
+        <button type="button" class="tab activa" data-tab="info">Información</button>
+        <button type="button" class="tab" data-tab="opiniones">Opiniones</button>
+      </div>
+      <div id="info" class="panel-tab visible">
+        <p>En la galería puedes ver tres presentaciones de pollo KFC.</p>
+      </div>
+      <div id="opiniones" class="panel-tab">
+        <p>Mi opción favorita son las alitas por su rebozado crujiente.</p>
+      </div>
+    </section>
+
+    <section class="carrusel">
+      <h2>Galería de pollo</h2>
+      <img src="img/cubo-kfc.webp" alt="Cubo de pollo KFC con patatas y salsas" width="800" height="600">
+      <button type="button" class="btn-anterior">Anterior</button>
+      <button type="button" class="btn-siguiente">Siguiente</button>
+    </section>
+
+    <p class="tarjeta">Pollo 1</p>
+    <p class="tarjeta">Pollo 2</p>
+    <p class="tarjeta">Pollo 3</p>
+
+    <section>
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Qué tipos de pollo hay?</summary>
+        <p>Hay dos tipos de pollo: original y crujiente.</p>
+      </details>
+      <details>
+        <summary>¿Cuál es el que no pica?</summary>
+        <p>El crujiente no lleva pimienta.</p>
+      </details>
+      <details>
+        <summary>¿Cómo escojo solo el pollo sin menú?</summary>
+        <p>Elige la opción de pollo por separado al hacer el pedido.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

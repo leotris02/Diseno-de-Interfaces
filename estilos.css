@@ -83,3 +83,40 @@ a:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 3px;
 }
+
+/* Unidades desplegables */
+summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary h2 {
+    margin: 0;
+}
+
+summary::after {
+    content: "+";
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+details[open] > summary::after {
+    content: "−";
+}
+
+details[open] > summary {
+    margin-bottom: 1rem;
+}
+
+summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}

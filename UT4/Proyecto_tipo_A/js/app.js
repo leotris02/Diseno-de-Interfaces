@@ -50,7 +50,7 @@ if (carrusel) {
   mostrarFoto(0);
 }
 
-// Validación de las cuatro páginas de reserva
+// Valido de las cuatro páginas de reserva
 const formulario = document.querySelector("#reserva");
 if (formulario) {
   const campos = formulario.querySelectorAll("input");

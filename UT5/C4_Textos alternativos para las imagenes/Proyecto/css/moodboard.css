@@ -1,0 +1,17 @@
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: #1E1E1E;
+  background: #F4F6F9;
+}
+h1, h2, h3, .marca, .boton {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #0A192F;
+}
+.cabecera, footer, .hero h1 {
+  background: #0A192F;
+  color: #F4F6F9;
+}
+.marca { color: #F4F6F9; }
+a { color: #0A192F; }
+.boton { background: #BFFF00; }
+.tarjeta, .detalle { background: white; }

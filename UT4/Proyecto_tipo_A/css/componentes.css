@@ -1,0 +1,134 @@
+h1, h2, h3 { margin: 0 0 12px; }
+section + section { margin-top: 30px; }
+.marca { text-decoration: none; font-weight: bold; font-size: 1.4rem; }
+.menu-lateral ul { list-style: none; margin: 0; padding: 0; }
+.menu-lateral a {
+  display: block;
+  padding: 12px;
+  margin-bottom: 8px;
+  text-decoration: none;
+  border: 1px solid #00B4D8;
+  border-radius: 8px;
+}
+.menu-lateral a:hover, .menu-lateral a[aria-current] {
+  border-color: #0A192F;
+  background: white;
+}
+.hero { position: relative; }
+.hero img { display: block; width: 100%; height: 245px; object-fit: cover; }
+.hero h1 { position: absolute; bottom: 14px; margin: 0; padding: 8px 16px; }
+.tarjeta, .detalle {
+  padding: 14px;
+  border: 1px solid #00B4D8;
+  border-radius: 10px;
+}
+.tarjeta { animation: aparecer 0.6s ease; }
+.foto { display: block; width: 100%; height: auto; margin-bottom: 16px; }
+.detalle { max-width: 560px; }
+.boton {
+  display: inline-flex;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.boton:hover, .boton:focus-visible { background: #DFFF80; box-shadow: 0 3px 8px #999; }
+video { display: block; width: 100%; max-width: 560px; }
+.redes a { background: #0A192F; padding: 6px; border-radius: 6px; }
+.redes img { display: block; }
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta { animation: none; }
+  .boton { transition: none; }
+}
+
+.sello { display: inline-block; padding: 4px 10px; border: 1px solid currentColor; border-radius: 4px; color: inherit; }
+
+
+/* Enlace de acceso directo al contenido principal */
+.saltar {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  z-index: 10;
+  transform: translateY(-200%);
+  padding: 12px 16px;
+  background: #0A192F;
+  color: #F4F6F9;
+  border-radius: 0 0 8px 8px;
+  font-weight: bold;
+}
+.saltar:focus {
+  transform: translateY(6px);
+  outline: 3px solid #BFFF00;
+}
+
+/* Foco de teclado */
+:focus-visible {
+  outline: 3px solid #0A192F;
+  outline-offset: 3px;
+}
+
+.cabecera :focus-visible,
+footer :focus-visible,
+.saltar:focus-visible {
+  outline-color: #BFFF00;
+}
+
+main:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Interacciones de la UT4 */
+button { cursor: pointer; font: inherit; color: #0A192F; border: 0; }
+.abrir-menu, [hidden] { display: none; }
+@media (max-width: 700px) {
+  .interactivo .abrir-menu { display: flex; margin-bottom: 10px; }
+  .menu-lateral.interactivo:not(.abierto) ul { display: none; }
+}
+.ver-detalles {
+  display: block;
+  background: transparent;
+  padding: 6px 0;
+  margin-bottom: 12px;
+  text-decoration: underline;
+}
+.ver-detalles[hidden] { display: none; }
+.carrusel {
+  max-width: 560px;
+  padding: 14px;
+  border: 1px solid #00B4D8;
+  border-radius: 10px;
+  background: white;
+}
+.diapositiva { margin: 0; }
+.carrusel.interactivo .diapositiva:not(.activa) { display: none; }
+.controles:not([hidden]) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .datos, .activa { animation: aparecer 0.3s ease; }
+}
+#reserva label { display: block; font-weight: bold; margin-top: 12px; }
+#reserva input {
+  font: inherit;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #0A192F;
+  border-radius: 6px;
+}
+#reserva input[aria-invalid="true"] { border-color: #A32020; }
+.error { display: block; color: #A32020; }
+#reserva button { margin-top: 18px; }
+#resultado:not(:empty) { padding: 12px; background: #DFFF80; overflow-wrap: anywhere; }

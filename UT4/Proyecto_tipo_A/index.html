@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Tu pista a solo un click</title>
+  <link rel="icon" href="recursos/logo.svg">
+  <script src="js/app.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&amp;family=Open+Sans:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="css/moodboard.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="recursos/logo.svg" width="45" height="45" alt="Inicio">
+      Tu pista a solo un click
+    </a>
+  </header>
+  <nav class="menu-lateral" aria-label="Menú principal">
+    <button class="abrir-menu boton" type="button" aria-expanded="false" aria-controls="opciones">
+      <span aria-hidden="true">☰</span> Menú
+    </button>
+    <ul id="opciones">
+        <li><a href="perfil.html">Perfil</a></li>
+        <li><a href="buscar.html">Buscar pista</a></li>
+        <li><a href="historial.html">Historial de reservas</a></li>
+        <li><a href="ajustes.html">Ajustes</a></li>
+    </ul>
+  </nav>
+  <main id="principal" tabindex="-1">
+    <section class="hero">
+      <img src="recursos/pista-1-960.webp" srcset="recursos/pista-1-480.webp 480w, recursos/pista-1-960.webp 960w" sizes="(max-width: 700px) 94vw, 75vw" alt="" width="960" height="576">
+      <h1>Conoce nuestras pistas</h1>
+    </section>
+    <section>
+      <h2>Reserva tu pista</h2>
+      <div class="pistas">
+      <article class="tarjeta" id="pista-1">
+        <img class="foto" src="recursos/pista-1-480.webp" alt="Dos jugadores en una pista azul de pádel al aire libre" width="480" height="288" loading="lazy">
+        <h3>Pista 1</h3>
+        <button type="button" class="ver-detalles" aria-expanded="true" aria-controls="datos-1" hidden>Ocultar detalles</button>
+        <p class="datos" id="datos-1">Aire libre · 19:30 h</p>
+        <a class="boton" href="reserva-1.html"><img src="recursos/sports_tennis.svg" alt="" width="18" height="18"> Reservar pista 1</a>
+      </article>
+      <article class="tarjeta" id="pista-2">
+        <img class="foto" src="recursos/pista-2-480.webp" alt="Pista azul de pádel bajo una cubierta metálica" width="480" height="288" loading="lazy">
+        <h3>Pista 2</h3>
+        <button type="button" class="ver-detalles" aria-expanded="true" aria-controls="datos-2" hidden>Ocultar detalles</button>
+        <p class="datos" id="datos-2">Techada · 20:00 h</p>
+        <a class="boton" href="reserva-2.html"><img src="recursos/sports_tennis.svg" alt="" width="18" height="18"> Reservar pista 2</a>
+      </article>
+      <article class="tarjeta" id="pista-3">
+        <img class="foto" src="recursos/pista-3-480.webp" alt="Pala y pelotas junto a las zapatillas de un jugador sobre la pista azul" width="480" height="288" loading="lazy">
+        <h3>Pista 3</h3>
+        <button type="button" class="ver-detalles" aria-expanded="true" aria-controls="datos-3" hidden>Ocultar detalles</button>
+        <p class="datos" id="datos-3">Aire libre · 20:00 h</p>
+        <a class="boton" href="reserva-3.html"><img src="recursos/sports_tennis.svg" alt="" width="18" height="18"> Reservar pista 3</a>
+      </article>
+      <article class="tarjeta" id="pista-4">
+        <img class="foto" src="recursos/pista-4-480.webp" alt="Detalle de la red sobre el suelo azul de la pista" width="480" height="288" loading="lazy">
+        <h3>Pista 4</h3>
+        <button type="button" class="ver-detalles" aria-expanded="true" aria-controls="datos-4" hidden>Ocultar detalles</button>
+        <p class="datos" id="datos-4">Techada · 20:30 h</p>
+        <a class="boton" href="reserva-4.html"><img src="recursos/sports_tennis.svg" alt="" width="18" height="18"> Reservar pista 4</a>
+      </article>
+      </div>
+    </section>
+    <section>
+      <h2>Pistas destacadas</h2>
+      <div class="carrusel">
+        <figure class="diapositiva">
+          <img class="foto" src="recursos/pista-1-480.webp" alt="Dos jugadores en una pista azul de pádel al aire libre" width="480" height="288" loading="lazy">
+          <figcaption><a href="reserva-1.html">Reservar pista 1</a> · Aire libre · 19:30 h</figcaption>
+        </figure>
+        <figure class="diapositiva">
+          <img class="foto" src="recursos/pista-2-480.webp" alt="Pista azul de pádel bajo una cubierta metálica" width="480" height="288" loading="lazy">
+          <figcaption><a href="reserva-2.html">Reservar pista 2</a> · Techada · 20:00 h</figcaption>
+        </figure>
+        <figure class="diapositiva">
+          <img class="foto" src="recursos/pista-3-480.webp" alt="Pala y pelotas junto a las zapatillas de un jugador sobre la pista azul" width="480" height="288" loading="lazy">
+          <figcaption><a href="reserva-3.html">Reservar pista 3</a> · Aire libre · 20:00 h</figcaption>
+        </figure>
+        <figure class="diapositiva">
+          <img class="foto" src="recursos/pista-4-480.webp" alt="Detalle de la red sobre el suelo azul de la pista" width="480" height="288" loading="lazy">
+          <figcaption><a href="reserva-4.html">Reservar pista 4</a> · Techada · 20:30 h</figcaption>
+        </figure>
+        <div class="controles" hidden>
+          <button type="button" class="boton" id="anterior">Anterior</button>
+          <span id="posicion" aria-live="polite"></span>
+          <button type="button" class="boton" id="siguiente">Siguiente</button>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Vídeo de presentación</h2>
+      <video controls playsinline preload="metadata" poster="recursos/pista-2-480.webp">
+        <source src="video/presentacion.mp4" type="video/mp4">
+        <source src="video/presentacion.webm" type="video/webm">
+        <a href="video/presentacion.mp4">Descargar vídeo de las pistas</a>
+      </video>
+    </section>
+  </main>
+  <footer>
+    <p>Proyecto Reserva de Pistas de Pádel - Leandro Trista Hernández, DAW 2</p>
+    <div class="redes">
+        <a href="https://www.instagram.com/"><img src="recursos/instagram.svg" width="24" height="24" alt="Instagram"></a>
+        <a href="https://x.com/"><img src="recursos/x.svg" width="24" height="24" alt="X"></a>
+        <a href="https://www.whatsapp.com/"><img src="recursos/whatsapp.svg" width="24" height="24" alt="WhatsApp"></a>
+    </div>
+    <p><a class="sello" href="documentacion/UT4/W3C/nu-index.png" target="_blank" rel="noopener">Ver validación HTML de la UT4 de Inicio</a></p>
+  </footer>
+</body>
+</html>

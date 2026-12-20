@@ -1,0 +1,15 @@
+Validación W3C - Nu HTML Checker vnu 26.12.12
+16/12/2026
+Método: File upload (archivos HTML de la copia corregida), errors & warnings only.
+
+index.html: 0 errores, 0 advertencias
+buscar.html: 0 errores, 0 advertencias
+perfil.html: 0 errores, 0 advertencias
+historial.html: 0 errores, 0 advertencias
+ajustes.html: 0 errores, 0 advertencias
+reserva-1.html: 0 errores, 0 advertencias
+reserva-2.html: 0 errores, 0 advertencias
+reserva-3.html: 0 errores, 0 advertencias
+reserva-4.html: 0 errores, 0 advertencias
+
+El resultado de index.html está documentado también en la captura W3C-Inicio.png.
